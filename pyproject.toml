@@ -1,0 +1,12 @@
+[project]
+name = "python-pnl"
+version = "0.1.0"
+authors = [
+    {name = "Piotr Opała", email = "opalapj@gmail.com"},
+]
+license = {text = "MIT"}
+dependencies = []
+requires-python = "==3.13.*"
+
+[tool.pdm]
+distribution = false
